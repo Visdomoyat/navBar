@@ -1,6 +1,6 @@
 import Navbar from "~/components/Navbar";
 import type { Route } from "./+types/home";
-
+import File from "~/components/File";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -10,5 +10,10 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Navbar />;
+  return (
+    <>
+      <Navbar />
+      
+    </>
+  );
 }

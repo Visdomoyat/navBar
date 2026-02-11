@@ -5,7 +5,7 @@ import { Link } from 'react-router'
 const Navbar = () => {
     const menuItems = [
         { name: 'File', path: '/file' },
-        { name: 'Home', path: '/home' },
+        { name: 'Home', path: '/' },
         { name: 'Insert', path: '/insert' },
         { name: 'Draw', path: '/draw' },
         { name: 'Design', path: '/design' },
